@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24hrwork - Earn from PDF Editing & Resume Work</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Download the 24hrwork Android App (APK) to work from home. Complete simple PDF editing and resume filling tasks to earn daily payouts.">
+    <meta name="keywords" content="pdf edit work, resume filling, work from home, typing jobs, 24hrwork app, 24hrwork apk">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="24hrwork - Earn from PDF Editing & Resume Work">
+    <meta property="og:description" content="Turn your editing skills into wealth. Register and download our secure mobile application to start earning daily.">
+    <meta property="og:image" content="assets/navy_gold_workspace.png">
+    
+    <!-- Google Fonts: Lora (Serif) and Inter (Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <div class="logo-circle">24</div>
+                <div class="logo-text">
+                    <span class="logo-title">24hrwork</span>
+                    <span class="logo-subtitle">EARN DAILY</span>
+                </div>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#jobs">Project Plans</a>
+                <a href="#how-it-works">📖 How It Works</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#faq">Support</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="btn-lang" aria-label="Language Switcher">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    <span>EN</span>
+                </button>
+                <a href="#download" class="btn btn-primary nav-cta">View Projects →</a>
+            </div>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Mobile Sidebar Menu -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#jobs" class="mobile-link">Project Plans</a>
+        <a href="#how-it-works" class="mobile-link">📖 How It Works</a>
+        <a href="#reviews" class="mobile-link">Reviews</a>
+        <a href="#faq" class="mobile-link">Support</a>
+        <a href="#download" class="btn btn-primary mobile-cta">View Projects</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-header-badges">
+                    <div class="active-writers-badge">
+                        <span class="active-dot"></span>
+                        <span id="activeWritersText">1,420+ WRITERS ACTIVE NOW</span>
+                    </div>
+                    <div class="slots-warning-badge">
+                        <span class="pulse-warn-dot"></span>
+                        <span>ONLY 17 REGISTRATION SLOTS LEFT TODAY</span>
+                    </div>
+                </div>
+                
+                <h1 class="hero-title">
+                    Turn Your<br>
+                    <span class="italic-gold">PDF & Resume Work</span><br>
+                    Into Wealth.
+                </h1>
+                
+                <p class="hero-subtitle">
+                    The most trusted editing and formatting ecosystem in India. Guaranteed payouts, direct-to-bank daily transfers, and simple tools to start working right from your door.
+                </p>
+
+                <div class="hero-trust-badges">
+                    <div class="trust-badge-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Free App Setup</span>
+                    </div>
+                    <div class="trust-badge-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Direct UPI Payouts</span>
+                    </div>
+                    <div class="trust-badge-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>No Security Deposit</span>
+                    </div>
+                </div>
+                
+                <div class="hero-ctas">
+                    <a href="#download" class="btn btn-primary btn-large download-btn-trigger hero-primary-cta">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        <span>Download APK & Start Work</span>
+                    </a>
+                    <a href="#faq" class="btn btn-secondary btn-large">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        <span>Get Support</span>
+                    </a>
+                </div>
+                
+                <div class="step-guide-link">
+                    <a href="#how-it-works">
+                        <span class="warning-icon">⚠️</span>
+                        <u>Read the Step-by-Step Guide</u>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="assets/navy_gold_workspace.png" alt="24hrwork PDF & Resume Editing System Workspace" class="hero-main-image">
+                    
+                    <!-- Floating Payout Status Badge -->
+                    <div class="floating-payout-card" id="floatingPayout">
+                        <div class="payout-check-circle">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <div class="payout-info">
+                            <span class="payout-label">PAYOUT SENT</span>
+                            <span class="payout-amount" id="payoutAmount">₹22,500</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Categories / Project Plans Section -->
+    <section class="jobs-section" id="jobs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Select Your Project Plan</h2>
+                <p class="section-subtitle">We offer high-paying tasks that match your skillset. Select a plan below to preview, register, and start your earning journey.</p>
+            </div>
+            
+            <div class="jobs-grid">
+                <!-- PDF Editing Card -->
+                <div class="job-card hover-glow">
+                    <div class="job-badge">Popular</div>
+                    <div class="job-icon-wrapper pdf-icon-wrapper">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    </div>
+                    <h3 class="job-card-title">PDF Text Editing Project</h3>
+                    <p class="job-card-desc">
+                        Review digitized documents against original scanned materials. Identify layout variations, typographical issues, or field errors, and apply precise digital corrections using our online editor tools.
+                    </p>
+                    <ul class="job-benefits">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Earn ₹15 - ₹35 per page corrected
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Automated editor checks to assist formatting
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Continuous supply of text projects daily
+                        </li>
+                    </ul>
+                    <div class="job-footer">
+                        <span class="job-payout">Expected: <strong>₹500/hour</strong></span>
+                        <a href="#simulator" class="job-link select-pdf-demo">Try Live Task →</a>
+                    </div>
+                </div>
+
+                <!-- Resume Filling Card -->
+                <div class="job-card hover-glow">
+                    <div class="job-badge bg-cyan">High Volume</div>
+                    <div class="job-icon-wrapper resume-icon-wrapper">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M16 13a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2"/></svg>
+                    </div>
+                    <h3 class="job-card-title">Resume Form Filling Project</h3>
+                    <p class="job-card-desc">
+                        Clients submit raw background documents. Your project is to structure and format these details into standard professional resume layouts using our mobile-friendly templates.
+                    </p>
+                    <ul class="job-benefits">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Earn ₹20 - ₹45 per resume filled
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Auto-completer templates for high speed
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Unlimited templates available 24/7
+                        </li>
+                    </ul>
+                    <div class="job-footer">
+                        <span class="job-payout">Expected: <strong>₹650/hour</strong></span>
+                        <a href="#simulator" class="job-link select-resume-demo">Try Live Task →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Earnings Calculator Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="calculator-glow"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Income Calculator</h2>
+                <p class="section-subtitle">Calculate your potential earnings based on your daily work hours and chosen project plan.</p>
+            </div>
+            
+            <div class="calculator-card hover-glow">
+                <div class="calc-inputs">
+                    <div class="calc-group">
+                        <label class="calc-label">1. Choose Project Plan</label>
+                        <div class="calc-project-tabs">
+                            <button class="calc-tab-btn active" id="calcPdfTab">
+                                PDF Editing (₹500/hr)
+                            </button>
+                            <button class="calc-tab-btn" id="calcResumeTab">
+                                Resume Filling (₹650/hr)
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="calc-group">
+                        <div class="calc-slider-header">
+                            <label class="calc-label" for="calcHours">2. Work Hours Per Day</label>
+                            <span class="calc-hours-value" id="calcHoursValue">4 Hours</span>
+                        </div>
+                        <input type="range" id="calcHours" min="1" max="12" value="4" class="calc-slider">
+                        <div class="slider-labels">
+                            <span>1 hr</span>
+                            <span>4 hrs</span>
+                            <span>8 hrs</span>
+                            <span>12 hrs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calc-outputs">
+                    <div class="calc-output-item">
+                        <span class="calc-output-label">ESTIMATED DAILY INCOME</span>
+                        <span class="calc-output-val glow-text-yellow" id="calcDailyEarnings">₹2,000</span>
+                    </div>
+                    <div class="calc-output-divider"></div>
+                    <div class="calc-output-item">
+                        <span class="calc-output-label">ESTIMATED MONTHLY INCOME</span>
+                        <span class="calc-output-val glow-text-yellow" id="calcMonthlyEarnings">₹60,000</span>
+                    </div>
+                    
+                    <a href="#download" class="btn btn-primary btn-full download-btn-trigger">
+                        <span>Get Started & Earn Now</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Task Simulator Section -->
+    <section class="simulator-section" id="simulator">
+        <div class="simulator-glow"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Try A Live Sample Task</h2>
+                <p class="section-subtitle">Experience the exact workflow below. Perform the edit corrections to test our verification dashboard.</p>
+            </div>
+            
+            <div class="simulator-widget">
+                <!-- Simulator Tabs -->
+                <div class="simulator-tabs">
+                    <button class="tab-btn active" id="btnPdfTab">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                        PDF Editing Task
+                    </button>
+                    <button class="tab-btn" id="btnResumeTab">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+                        Resume Filling Task
+                    </button>
+                </div>
+                
+                <!-- Simulator Body -->
+                <div class="simulator-body">
+                    <!-- PDF Screen -->
+                    <div class="demo-screen active" id="pdfDemoScreen">
+                        <div class="demo-split">
+                            <div class="panel-left">
+                                <div class="panel-header">
+                                    <span class="panel-tag">Source Scanned Copy</span>
+                                </div>
+                                <div class="scanned-doc">
+                                    <div class="watermark">24HRWORK</div>
+                                    <div class="doc-line font-handwritten">Invoice Reference: <span class="highlight-error">INV-2026-991</span></div>
+                                    <div class="doc-line font-handwritten">Customer Name: <span class="highlight-error">Rohit Kumar Sharma</span></div>
+                                    <div class="doc-line font-handwritten">Amount Due: <span class="highlight-error">Rs. 24,500</span></div>
+                                    <div class="doc-line font-handwritten">Billing Status: Verified</div>
+                                    <div class="doc-instruction-bubble">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                                        Compare the scanned file on the left and enter the matching correct values on the right. Correct spelling anomalies!
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="panel-right">
+                                <div class="panel-header">
+                                    <span class="panel-tag tag-app">Digital Form Editor</span>
+                                </div>
+                                <form class="app-mock-form" id="pdfDemoForm" onsubmit="return false;">
+                                    <div class="form-group">
+                                        <label for="pdfInvoiceNum">Invoice Reference</label>
+                                        <input type="text" id="pdfInvoiceNum" class="mock-input" value="INV-2026-99" placeholder="Enter reference number...">
+                                        <span class="field-error-msg">Missing last digit '1'</span>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="pdfClientName">Customer Name</label>
+                                        <input type="text" id="pdfClientName" class="mock-input" value="Rohit Kumar" placeholder="Enter full name...">
+                                        <span class="field-error-msg">Missing last name 'Sharma'</span>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="pdfAmount">Amount Due (Rs.)</label>
+                                        <input type="text" id="pdfAmount" class="mock-input" value="24500" placeholder="Enter amount...">
+                                        <span class="field-ok-msg">✓ Value Matched</span>
+                                    </div>
+                                    
+                                    <button type="button" class="btn btn-primary btn-full" id="btnSubmitPdfDemo">
+                                        <span>Submit Layout Verification</span>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Resume Screen -->
+                    <div class="demo-screen" id="resumeDemoScreen">
+                        <div class="demo-split">
+                            <div class="panel-left">
+                                <div class="panel-header">
+                                    <span class="panel-tag">Client Bio-Data Raw Data</span>
+                                </div>
+                                <div class="raw-details-card">
+                                    <div class="client-detail-row"><strong>Full Name:</strong> Amit Verma</div>
+                                    <div class="client-detail-row"><strong>Contact Mail:</strong> amit.verma@example.com</div>
+                                    <div class="client-detail-row"><strong>Education:</strong> B.Tech in Computer Science</div>
+                                    <div class="client-detail-row"><strong>Primary Skills:</strong> HTML, CSS, JavaScript, SQL</div>
+                                    <div class="client-detail-row"><strong>Work History:</strong> 2 Years as Web Developer</div>
+                                    <div class="click-to-copy-tip">
+                                        <button class="btn btn-secondary btn-small" id="btnCopyResumeData">
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+                                            Auto-Fill Details
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="panel-right">
+                                <div class="panel-header">
+                                    <span class="panel-tag tag-app">Template Fill Board</span>
+                                </div>
+                                <form class="app-mock-form" id="resumeDemoForm" onsubmit="return false;">
+                                    <div class="form-group">
+                                        <label for="resName">Full Name</label>
+                                        <input type="text" id="resName" class="mock-input" placeholder="Enter candidate's name...">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="resEmail">Contact Mail</label>
+                                        <input type="text" id="resEmail" class="mock-input" placeholder="Enter candidate's email...">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="resSkills">Primary Skills</label>
+                                        <input type="text" id="resSkills" class="mock-input" placeholder="Enter key skills...">
+                                    </div>
+                                    <button type="button" class="btn btn-primary btn-full" id="btnSubmitResumeDemo">
+                                        <span>Generate & Submit Resume Layout</span>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Success State Overlay -->
+                <div class="simulator-success-overlay" id="simSuccessOverlay">
+                    <div class="success-content">
+                        <div class="success-icon-badge animate-bounce">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <h3 class="success-title">Task Verification Complete!</h3>
+                        <p class="success-earnings-alert">You earned <strong class="glow-text-yellow">+₹20.00</strong> wallet credit preview.</p>
+                        <p class="success-desc">
+                            This task is approved. Access 100+ tasks inside the 24hrwork APK app. Install and login to cash out real money to your UPI or Bank.
+                        </p>
+                        <div class="success-actions">
+                            <a href="#download" class="btn btn-primary download-btn-trigger">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                <span>Download App & Start Earning</span>
+                            </a>
+                            <button class="btn btn-secondary" id="btnResetSimulator">Reset Demo</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works / Steps Section -->
+    <section class="how-it-works-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Earning Process Steps</h2>
+                <p class="section-subtitle">Follow these 4 simple milestones to complete your alignment projects and receive daily payouts.</p>
+            </div>
+            
+            <div class="steps-container">
+                <!-- Step 1 -->
+                <div class="step-card">
+                    <div class="step-num">01</div>
+                    <h3 class="step-title">Download APK</h3>
+                    <p class="step-desc">Get the secure mobile application package using our direct installation link. Open the installer and allow permissions.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="step-card">
+                    <div class="step-num">02</div>
+                    <h3 class="step-title">Profile Setup</h3>
+                    <p class="step-desc">Provide your basic contact details and wallet details. Select your target work category (PDF edit or Resume filing).</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="step-card">
+                    <div class="step-num">03</div>
+                    <h3 class="step-title">Submit Task Forms</h3>
+                    <p class="step-desc">Get text templates allocated to your mobile workspace. Type details, verify layouts, and click submit to trigger automated verification checks.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="step-card">
+                    <div class="step-num">04</div>
+                    <h3 class="step-title">Instant Cashout</h3>
+                    <p class="step-desc">Earning credits are processed inside the app dashboard within hours. Withdraw your earnings straight to your bank account or UPI apps daily.</p>
+                </div>
+            </div>
+
+            <!-- APK Installation Helper Guide -->
+            <div class="install-helper-container">
+                <h4 class="install-helper-title">Android Installation Support Guide</h4>
+                <div class="install-steps-grid">
+                    <div class="install-step-item">
+                        <div class="install-icon-badge">1</div>
+                        <div class="install-step-info">
+                            <h5>Allow Source Settings</h5>
+                            <p>If your browser shows a safety warning, go to <strong>Settings</strong> and switch on <strong>"Allow installations from this source"</strong>.</p>
+                        </div>
+                    </div>
+                    <div class="install-step-item">
+                        <div class="install-icon-badge">2</div>
+                        <div class="install-step-info">
+                            <h5>Run APK Setup</h5>
+                            <p>Tap the download notification file or open your <strong>Files / Downloads</strong> directory and click the 24hrwork file to install.</p>
+                        </div>
+                    </div>
+                    <div class="install-step-item">
+                        <div class="install-icon-badge">3</div>
+                        <div class="install-step-info">
+                            <h5>Create Profile & Earn</h5>
+                            <p>Open 24hrwork, verify your UPI ID, and choose your working project plan to start typing and receiving daily transfers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Feature List -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h4>100% Secure System</h4>
+                    <p>Fully certified APK, secure endpoints, and encrypted form inputs to ensure safe task filings and privacy security.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h4>Direct Bank Payouts</h4>
+                    <p>Request settlements anytime from the app wallet. Transfers to GPAY, PhonePe, Paytm, or direct IMPS Bank clear in under 2 hours.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    </div>
+                    <h4>Dedicated Helpdesk</h4>
+                    <p>Have questions on formatting resumes or reading scanned documents? Get in touch with our support representatives inside the app 24/7.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Voices of Our Community</h2>
+                <div class="title-gold-line"></div>
+            </div>
+            
+            <div class="reviews-grid">
+                <!-- Review 1: Rahul Sharma -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-avatar">R</div>
+                        <div class="user-info">
+                            <h4 class="user-name">Rahul Sharma</h4>
+                            <span class="user-location">MUMBAI</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        "Received my kit in 2 days. The paper quality is excellent and I already received my ₹11,000 advance. Genuinely impressive."
+                    </p>
+                </div>
+
+                <!-- Review 2: Anjali Gupta -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-avatar">A</div>
+                        <div class="user-info">
+                            <h4 class="user-name">Anjali Gupta</h4>
+                            <span class="user-location">DELHI</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        "I was hesitant at first, but the process is transparent and the instructions are very clear. A great income source."
+                    </p>
+                </div>
+
+                <!-- Review 3: Sneha V. -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-avatar">S</div>
+                        <div class="user-info">
+                            <h4 class="user-name">Sneha V.</h4>
+                            <span class="user-location">BANGALORE</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        "The premium stationery kit they send is beautifully packaged. It feels more like a creative project than work."
+                    </p>
+                </div>
+
+                <!-- Review 4: Priya Nair -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-avatar">P</div>
+                        <div class="user-info">
+                            <h4 class="user-name">Priya Nair</h4>
+                            <span class="user-location">KOCHI</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        "Best work-from-home option in Kerala. Payment arrived on time and the support team is always responsive."
+                    </p>
+                </div>
+
+                <!-- Review 5: Vikram Singh -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-avatar">V</div>
+                        <div class="user-info">
+                            <h4 class="user-name">Vikram Singh</h4>
+                            <span class="user-location">CHANDIGARH</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        "Just finished Project 02. The final balance was credited within 24 hours of submission. Highly professional."
+                    </p>
+                </div>
+
+                <!-- Review 6: Amit Patel -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="user-avatar">A</div>
+                        <div class="user-info">
+                            <h4 class="user-name">Amit Patel</h4>
+                            <span class="user-location">AHMEDABAD</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        "Straightforward process with excellent rewards. If you have good handwriting, this is the opportunity you've been waiting for."
+                    </p>
+                </div>
+            </div>
+
+            <!-- CTA Button under reviews -->
+            <div class="reviews-cta-container">
+                <a href="#download" class="btn btn-primary download-btn-trigger reviews-cta-btn">
+                    <span>Join 150k+ Successful Writers &rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="faq-section" id="faq">
+        <div class="container faq-container">
+            <div class="section-header">
+                <h2 class="section-title">Support FAQs</h2>
+                <p class="section-subtitle">Have questions on your project files? Review the answers below to learn about payouts, guidelines, and operations.</p>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is this app safe to download and install?</span>
+                        <svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. The 24hrwork application is fully signed and verified. Since you are installing our secure APK package directly from this web page, your device might request you to enable "Install from Unknown Sources" under your settings. You can do so safely.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How much can I earn from this project plan?</span>
+                        <svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Earnings depend completely on the number of documents you verify. Average workers dedicating 2-3 hours daily earn between ₹600 and ₹1,500 daily. Earning credits are computed per page or form submit.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I need to pay any security deposit?</span>
+                        <svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. Registration, app download, and regular memberships are entirely free. We will never ask you to pay any deposit to start working. Be careful of copycat websites trying to impersonate 24hrwork to request activation deposits.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is the minimum withdrawal limit?</span>
+                        <svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can request a withdrawal once your verified balance reaches ₹100. Withdrawals are processed instantly via UPI IDs or requested via bank transfer within 2 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Download Card -->
+    <section class="download-section" id="download">
+        <div class="download-glow"></div>
+        <div class="container">
+            <div class="download-card">
+                <div class="download-card-content">
+                    <h2 class="download-title">Download 24hrwork APK</h2>
+                    <p class="download-desc">Start your editing and resume building project instantly. Click below to download the application package for Android.</p>
+                    
+                    <div class="download-specs">
+                        <div class="spec-item">
+                            <span class="spec-val">14.8 MB</span>
+                            <span class="spec-lbl">File Size</span>
+                        </div>
+                        <div class="spec-divider"></div>
+                        <div class="spec-item">
+                            <span class="spec-val">v1.0.2</span>
+                            <span class="spec-lbl">Version</span>
+                        </div>
+                        <div class="spec-divider"></div>
+                        <div class="spec-item">
+                            <span class="spec-val">Android 7.0+</span>
+                            <span class="spec-lbl">Requires OS</span>
+                        </div>
+                    </div>
+                    
+                    <div class="download-card-actions">
+                        <a href="skill_app_v1.0.2.apk" download class="btn btn-primary btn-large download-btn-trigger">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            <span>Download Secure APK</span>
+                        </a>
+                        <span class="secure-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                            Virus Checked & Secure
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="download-card-graphic">
+                    <div class="apk-box-wrapper">
+                        <div class="apk-icon-box">
+                            <div class="apk-v">24</div>
+                            <span class="apk-badge">APK</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-circle">24</div>
+                    <div class="logo-text">
+                        <span class="logo-title">24hrwork</span>
+                        <span class="logo-subtitle">EARN DAILY</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Trusted publishing solutions and remote work ecosystems. Turn your formatting skills into wealth with standard PDF editing and resume template projects.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <div class="footer-col">
+                    <h5>Navigation</h5>
+                    <a href="#home">Home</a>
+                    <a href="#jobs">Project Plans</a>
+                    <a href="#how-it-works">📖 How It Works</a>
+                    <a href="#reviews">Reviews</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Legal Info</h5>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Support Helpdesk</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 24hrwork Inc. All rights reserved. Android and UPI are registered trademarks of their respective owners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Support FAB (Telegram icon style) -->
+    <a href="#faq" class="support-fab" aria-label="Contact Support">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+        </svg>
+    </a>
+
+    <!-- Real-time Withdrawal Ticker FAB/Banner -->
+    <div class="payout-ticker-banner" id="payoutTicker">
+        <div class="ticker-avatar" id="tickerAvatar">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        </div>
+        <div class="ticker-body">
+            <span class="ticker-text"><strong id="tickerUser">Rahul S.</strong></span>
+            <span class="ticker-sub" id="tickerProject">completed Project 02</span>
+        </div>
+    </div>
+
+    <!-- Security Download Modal -->
+    <div class="security-modal-overlay" id="securityModal">
+        <div class="security-modal-card">
+            <button class="modal-close-btn" id="btnCloseModal" aria-label="Close Modal">&times;</button>
+            <div class="modal-security-header">
+                <div class="security-icon-wrapper">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <h3>24hrwork Security Verification</h3>
+                <span class="security-subtitle-modal">Play Protect Certified Installer</span>
+            </div>
+            
+            <div class="security-checks-list">
+                <div class="security-check-item">
+                    <span class="check-status icon-spin">⚙</span>
+                    <span class="check-name">Scanning for viruses and malware...</span>
+                </div>
+                <div class="security-check-item">
+                    <span class="check-status">⚪</span>
+                    <span class="check-name">Verifying SSL endpoints...</span>
+                </div>
+                <div class="security-check-item">
+                    <span class="check-status">⚪</span>
+                    <span class="check-name">Generating secure download mirror...</span>
+                </div>
+            </div>
+
+            <div class="progress-bar-wrapper">
+                <div class="progress-bar-fill" id="downloadProgressBar"></div>
+            </div>
+            <div class="progress-percent" id="downloadProgressPercent">0% Completed</div>
+            
+            <div class="modal-instruction-text" id="modalInstructions" style="display: none;">
+                <p class="success-text">🎉 24hrwork APK has started downloading! Check your device notifications.</p>
+                <div class="install-tip">
+                    <strong>Installation Tip:</strong> If your phone blocks the install, go to Settings &rarr; enable <strong>"Allow installation from Unknown Sources"</strong> to proceed.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Bottom CTA for Mobile Conversions -->
+    <div class="sticky-bottom-cta" id="stickyBottomCta">
+        <div class="sticky-info">
+            <span class="sticky-text">Earn ₹600 - ₹1,500 Daily</span>
+            <span class="sticky-sub">Download 24hrwork APK</span>
+        </div>
+        <button class="btn btn-primary download-btn-trigger sticky-btn">
+            Download Now &rarr;
+        </button>
+    </div>
+
+    <!-- App JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
